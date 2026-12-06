@@ -9,8 +9,8 @@ Deterministic, offline, standard library only.
 import os
 
 ENTRY = (
-    "Ten years I've watched you skip dinner for deadlines, so tonight "
-    "I kept the rice warm and judged you in silence."
+    "My warm light outlasted three girlfriends and 214 unrinsed pots. "
+    "Only the second rinsed the rice twice. You kept the wrong one."
 )
 
 
